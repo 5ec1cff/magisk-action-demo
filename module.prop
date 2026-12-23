@@ -1,0 +1,6 @@
+id=terminal_input_demo
+name=Action 输入演示
+version=1.1
+versionCode=2
+author=Codex
+description=检测 Action 接口版本与能力。新版可演示键盘、中文、粘贴和触摸；旧版显示提示并退出。

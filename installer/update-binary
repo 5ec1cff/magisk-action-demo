@@ -1,0 +1,7 @@
+#!/sbin/sh
+# Use the module installer provided by the installed Magisk.
+OUTFD=$2
+ZIPFILE=$3
+export OUTFD ZIPFILE
+. /data/adb/magisk/util_functions.sh || exit 1
+install_module
